@@ -24,7 +24,7 @@ Gosto de tirar projetos do papel até o deploy, e de entender o que acontece por
 Hoje construo APIs com **Python e FastAPI** e estou estudando **Java com Spring Boot**.
 Também tenho interesse em **cibersegurança**.
 
-🎯 Buscando **estágio em desenvolvimento backend**.
+Buscando **primeiro estágio em tecnologia**: desenvolvimento, backend, dados ou segurança.
 
 ---
 
