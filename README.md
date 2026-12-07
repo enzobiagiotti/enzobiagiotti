@@ -76,15 +76,6 @@ Buscando **primeiro estágio em tecnologia**: desenvolvimento, backend, dados ou
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=enzobiagiotti&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=enzobiagiotti&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
----
-
 <p align="center">
   Aberto a conversas sobre projetos, estágios e oportunidades 🚀
 </p>
